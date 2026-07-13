@@ -1,0 +1,122 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    color: white;
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+}
+
+.container{
+    width: 420px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.container > div:first-child{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#todo-input{
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#todo-input:focus{
+    border-color: #2575fc;
+}
+
+#add-btn{
+    padding: 12px 20px;
+    border: none;
+    background: #2575fc;
+    color: white;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#add-btn:hover{
+    background: #1d5ed6;
+    transform: scale(1.05);
+}
+
+#todo-items-containers{
+    list-style: none;
+}
+
+#todo-items-containers li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f5f7fa;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+    word-break: break-word;
+}
+
+#todo-items-containers li:hover{
+    background: #e8f0ff;
+}
+
+#todo-items-containers button{
+    background: crimson;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#todo-items-containers button:hover{
+    background: darkred;
+}
+
+/* Responsive */
+@media (max-width: 480px){
+
+    .container{
+        width: 90%;
+    }
+
+    h1{
+        font-size: 2rem;
+    }
+
+    .container > div:first-child{
+        flex-direction: column;
+    }
+
+    #add-btn{
+        width: 100%;
+    }
+}
